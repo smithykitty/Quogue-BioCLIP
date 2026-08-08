@@ -1,0 +1,62 @@
+# SigLIP2 zero-shot scene vocabulary — for images BioCLIP2 leaves as 'unknown'
+# (no animal/plant). Mapped to Cara's tag list (documents/QWR Capstone Project
+# - List of Photo Tags.docx). One label per line: slug = natural-language prompt.
+# Slugs become filename tags and XMP/IPTC keywords, so Windows search for
+# "sunset" / "snow" / "field" works. Generic, visually-describable scenes live
+# here.
+
+# --- seasons / sky (Cara: Sunsets, Seasons, Snow, Fall, Spring/Summer) -------
+sunset            = a sunset or sunrise with colorful sky
+snow              = a snowy winter landscape
+fall-foliage      = autumn trees with red orange and yellow leaves
+green-foliage     = green spring or summer foliage
+sky               = a sky with clouds
+
+# --- water / land scenery (Cara: Pond, Field, Spillway) ----------------------
+pond              = a pond or lake
+wetland           = a marsh or wetland
+field             = an open grassy field or meadow
+forest            = a forest of trees
+spillway          = a water spillway or small dam
+
+# --- refuge features (Cara: Trails, Benches, Bridge, Fairy Dell, Greenhouse) -
+trail             = a walking trail or path through nature
+boardwalk         = a wooden boardwalk through forest or marsh
+bridge            = a wooden footbridge over water
+bench             = a park bench outdoors
+greenhouse        = a glass greenhouse building
+building          = a wooden building or shed outdoors
+sign              = an informational sign with text
+
+# --- people / activities (Cara: Teaching Photos, Events, Kayaking) -----------
+person            = a single person outdoors
+people            = a group of people at an event
+kayaking          = people kayaking or canoeing on water
+children          = children at an outdoor education program
+campfire          = a campfire
+
+# --- landmarks (Cara: Amphitheatre, Animal Enclosures, Nature Center,
+# Entrance Booth). Fairy Dell and the Ice House are named places zero-shot
+# can't know — exemplar matching territory, deliberately not attempted here.
+amphitheatre      = an outdoor amphitheater with rows of wooden benches
+animal-enclosure  = an animal enclosure with wire mesh fencing or a cage
+nature-center     = a nature center or visitor center building
+entrance-booth    = a small wooden entrance kiosk or ticket booth
+
+# --- broad animal groups (Cara: Birds, Reptiles, Mammals, Insects) — coarse
+# fallbacks for review/event photos where BioCLIP had no confident species
+bird              = a bird
+bird-of-prey      = a hawk, owl, or bird of prey
+turtle            = a turtle
+snake             = a snake
+frog              = a frog or toad
+deer              = a deer
+fox               = a fox
+rabbit            = a rabbit
+butterfly         = a butterfly
+dragonfly         = a dragonfly
+
+# --- other subjects ----------------------------------------------------------
+flowers           = blooming flowers
+ice               = a frozen pond or icy landscape
+garden            = a vegetable or flower garden

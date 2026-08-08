@@ -1,0 +1,31 @@
+[project]
+name = "quogue-wildlife-image"
+version = "1.0.0"
+description = "Searchable image management and tagging pipeline for Quogue Wildlife Refuge media."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "numpy>=2.4.4",
+    "pandas>=3.0.2",
+    "pillow>=12.2.0",
+    "pillow-heif>=1.4.0",
+    "polars>=1.40.1",
+    "pybioclip>=2.1.5",
+    "python-dotenv>=1.2.2",
+    "python-magic>=0.4.27",
+    "torch>=2.6.0",
+    "tqdm>=4.67.3",
+    "transformers>=4.49.0",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.12",
+]
+
+[tool.ruff]
+line-length = 79
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]

@@ -1,0 +1,38 @@
+# Event / content vocabulary harvested from original folder names.
+# Format: tag = comma-separated aliases (case-insensitive, matched on whole
+# words within folder names, so "sep" matches "SEP 2012" but not "september").
+# Seeded from the inventory folder census (2026-07); curate freely — junk
+# folders ("New Folder", "Disk 3", bare years) simply match nothing.
+
+# events
+benefit = benefit
+gala = gala
+summer-ecology-program = sep, summer ecology program
+little-naturalists = ln, little naturalists
+halloween = halloween, holloween
+earth-day = earth day
+auction = auction
+photobooth = photobooth, photo booth
+annual-appeal = annual appeal
+enchanted = enchanted
+bench-building = bench building
+camp = camp, camps
+egg-hunt = egg hunt, egg hunts, easter
+fourth-of-july = fourth of july, july 4, july 4th, 4th of july
+kayaking = kayak, kayaks, kayaking
+teaching-photos = teaching, teaching photos
+new-years = new years, new year, new years eve, new years day, nye
+groundhog-day = groundhog, groundhog day, groundhogs day
+christmas = christmas, xmas, santa
+thanksgiving = thanksgiving, turkey trot
+
+# content categories
+bats = bat, bats
+beehives = beehive, beehives
+raptor = raptor, raptors
+animal-care = animal care, animal photos, individual animals
+nature-center = nature center
+scenery = scenery
+staff-volunteer = staff, volunteer
+history = history, historic, old scans
+newsletter = newsletter, newsletters
